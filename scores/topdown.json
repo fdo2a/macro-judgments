@@ -1,6 +1,6 @@
 {
  "rule": "topdown-v1",
- "generated_at": "2026-12-10T03:11:47Z",
+ "generated_at": "2026-12-10T20:56:55Z",
  "note": "판단 기록의 확인일 뿐이다. 칸마다 1년에 확인되는 판단이 많지 않아 실력이나 엣지를 주장하지 않는다.",
  "counts": {
   "growth": {
@@ -131,9 +131,24 @@
    "first_entry": null,
    "report_seen": true,
    "cells": {}
+  },
+  {
+   "t": "2026-12-10",
+   "question": "sent",
+   "written": false,
+   "entries": 0,
+   "critique": {
+    "ok": 0,
+    "failed": 0,
+    "missing": 0
+   },
+   "report": null,
+   "first_entry": null,
+   "report_seen": false,
+   "cells": {}
   }
  ],
- "days_total": 4,
+ "days_total": 5,
  "days_written": 0,
  "judgments": []
 }
