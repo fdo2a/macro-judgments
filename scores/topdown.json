@@ -1,6 +1,6 @@
 {
  "rule": "topdown-v1",
- "generated_at": "2026-12-11T20:56:58Z",
+ "generated_at": "2026-12-11T22:41:56Z",
  "note": "판단 기록의 확인일 뿐이다. 칸마다 1년에 확인되는 판단이 많지 않아 실력이나 엣지를 주장하지 않는다.",
  "counts": {
   "growth": {
@@ -160,9 +160,12 @@
     "failed": 0,
     "missing": 0
    },
-   "report": null,
+   "report": {
+    "status": "compared",
+    "first_commit_at": "2026-12-11T22:29:21Z"
+   },
    "first_entry": null,
-   "report_seen": false,
+   "report_seen": true,
    "cells": {}
   }
  ],
