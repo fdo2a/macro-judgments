@@ -1,0 +1,21 @@
+{
+  "rule": "topdown-v1",
+  "t": "2026-12-15",
+  "post": "posts/2026-12-15.html",
+  "first_commit_sha": "f3c673ec6aa1130b4b2f743e93d9fa01f45cde95",
+  "first_commit_at": "2026-12-16T07:02:06Z",
+  "status": "compared",
+  "report_date": "2026-12-15",
+  "cells": {
+    "growth": "그대로",
+    "inflation": "재가속",
+    "bonds": "우호",
+    "equities": "중립"
+  },
+  "text": {
+    "policy": "동결 중심 — 12월 25bp 인상 뒤 6개월 동안 추가 인상 없음을 예상(근원 CPI 0.2% 규칙 발동, 반올림 경계라 확신 낮음)",
+    "fx": "미국의 2년물 금리가 독일과 일본보다 높아 달러 보유에 유리하지만 최근 한 주간 금리차가 축소됐다."
+  },
+  "why": null,
+  "mine_at_compare": {}
+}
