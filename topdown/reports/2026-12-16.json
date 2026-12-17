@@ -1,0 +1,21 @@
+{
+  "rule": "topdown-v1",
+  "t": "2026-12-16",
+  "post": "posts/2026-12-16.html",
+  "first_commit_sha": "8a1ecb26cddb5660fb331ed0c87821f2273ca643",
+  "first_commit_at": "2026-12-17T18:34:30Z",
+  "status": "compared",
+  "report_date": "2026-12-16",
+  "cells": {
+    "growth": "그대로",
+    "inflation": "재가속",
+    "bonds": "우호",
+    "equities": "중립"
+  },
+  "text": {
+    "policy": "향후 6개월 동결을 기본 전망으로 유지하되 확신은 낮다.",
+    "fx": "미국의 단기 금리 우위와 유럽의 에너지 수입 부담이 달러를 지지하나 독일·일본과의 금리차는 한 주간 축소됐다."
+  },
+  "why": null,
+  "mine_at_compare": {}
+}
