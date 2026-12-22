@@ -1,0 +1,21 @@
+{
+  "rule": "topdown-v1",
+  "t": "2026-12-22",
+  "post": "posts/2026-12-22.html",
+  "first_commit_sha": "64d9069cb9f887124e3d57780709f87bee874a9c",
+  "first_commit_at": "2026-12-22T23:10:20Z",
+  "status": "compared",
+  "report_date": "2026-12-22",
+  "cells": {
+    "growth": "그대로",
+    "inflation": "재가속",
+    "bonds": "우호",
+    "equities": "중립"
+  },
+  "text": {
+    "policy": "향후 6개월 동결을 기본 전망으로 유지하되 확신은 낮다.",
+    "fx": "미국과 독일·일본의 2년물 금리차가 한 주간 모두 확대됐다. 미국의 인상 기대가 약해지면 달러 자산의 금리 우위도 줄어들 수 있다."
+  },
+  "why": null,
+  "mine_at_compare": {}
+}
