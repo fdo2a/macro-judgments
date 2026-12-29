@@ -1,0 +1,21 @@
+{
+  "rule": "topdown-v1",
+  "t": "2026-12-28",
+  "post": "posts/2026-12-28.html",
+  "first_commit_sha": "27e8e827bfad0e8e4de728c502b16beab1937cf1",
+  "first_commit_at": "2026-12-29T00:49:06Z",
+  "status": "compared",
+  "report_date": "2026-12-28",
+  "cells": {
+    "growth": "그대로",
+    "inflation": "재가속",
+    "bonds": "중립",
+    "equities": "중립"
+  },
+  "text": {
+    "policy": "향후 6개월 동결을 기본 전망으로 유지하되 확신은 낮다.",
+    "fx": "미국의 2년물 금리가 일본보다 295.5bp 높다. 연준 인상 기대가 약해지면 달러의 금리 우위도 줄 수 있다."
+  },
+  "why": null,
+  "mine_at_compare": {}
+}
