@@ -1,0 +1,13 @@
+{
+  "rule": "topdown-v1",
+  "t": "2026-12-29",
+  "post": "posts/2026-12-29.html",
+  "first_commit_sha": "dcf9509fd215f738db976c2a6164b3d8acdf0f30",
+  "first_commit_at": "2026-12-31T10:37:01Z",
+  "status": "date_mismatch",
+  "report_date": "2026-12-30",
+  "cells": null,
+  "text": null,
+  "why": null,
+  "mine_at_compare": {}
+}
