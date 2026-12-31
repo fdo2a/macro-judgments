@@ -1,0 +1,21 @@
+{
+  "rule": "topdown-v1",
+  "t": "2026-12-30",
+  "post": "posts/2026-12-30.html",
+  "first_commit_sha": "464d37def6ac70247adc3846ebaf94cb5ed5774d",
+  "first_commit_at": "2026-12-31T10:33:04Z",
+  "status": "compared",
+  "report_date": "2026-12-30",
+  "cells": {
+    "growth": "그대로",
+    "inflation": "재가속",
+    "bonds": "중립",
+    "equities": "중립"
+  },
+  "text": {
+    "policy": "향후 6개월 동결을 기본 전망으로 유지하되 확신은 낮다.",
+    "fx": "미국과 일본의 2년물 금리차는 291.9bp로 한 주 동안 5.9bp 축소됐다. 연준 인상 기대가 약해져 미국 금리가 일본 금리보다 더 내리면 달러의 금리 우위도 줄어들 수 있다."
+  },
+  "why": null,
+  "mine_at_compare": {}
+}
