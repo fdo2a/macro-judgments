@@ -1,0 +1,21 @@
+{
+  "rule": "topdown-v1",
+  "t": "2026-12-31",
+  "post": "posts/2026-12-31.html",
+  "first_commit_sha": "7703cf0d00283e158903653b8227e4386d1f0869",
+  "first_commit_at": "2027-01-01T06:00:03Z",
+  "status": "compared",
+  "report_date": "2026-12-31",
+  "cells": {
+    "growth": "그대로",
+    "inflation": "재가속",
+    "bonds": "중립",
+    "equities": "중립"
+  },
+  "text": {
+    "policy": "향후 6개월 동결을 기본 전망으로 유지하되 확신은 낮다.",
+    "fx": "미국과 일본의 2년물 금리차는 306.2bp로 한 주 새 8.4bp 확대됐다. 일본은 12월 30일 기준이다. 인상 기대가 약해지면 달러의 금리 우위가 줄 수 있다."
+  },
+  "why": null,
+  "mine_at_compare": {}
+}
